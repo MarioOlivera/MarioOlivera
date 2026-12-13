@@ -11,7 +11,7 @@ Soy Desarrollador Full Stack.
 - PHP, LARAVEL, CODEIGNITER
 - SQL
 
-Tengo un proyecto propio que en mis tiempos libres le voy dando amor: **"Wauvet"**, una solución SaaS para la gestión de veterinarias que optimiza la administración de turnos, pacientes y facturación. 🐾
+Tengo un proyecto propio que en mis tiempos libres le voy dando amor, una solución SaaS para la gestión de veterinarias que optimiza la administración de turnos, pacientes y facturación. 🐾
 
 ### Contacto:
 - [LinkedIn](https://www.linkedin.com/in/mario-olivera-107141106)
